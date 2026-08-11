@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Overload App</string>
+
+    <!-- Auth: shared fields -->
+    <string name="auth_field_name">Name</string>
+    <string name="auth_field_email">Email</string>
+    <string name="auth_field_password">Password</string>
+    <string name="auth_password_show">Show</string>
+    <string name="auth_password_hide">Hide</string>
+
+    <!-- Auth: login -->
+    <string name="login_title">Sign in</string>
+    <string name="login_subtitle">Log in to keep tracking your progress</string>
+    <string name="login_submit">Sign in</string>
+    <string name="login_go_to_register">No account yet? Sign up</string>
+
+    <!-- Auth: register -->
+    <string name="register_title">Create account</string>
+    <string name="register_subtitle">Start logging your workouts</string>
+    <string name="register_submit">Create account</string>
+    <string name="register_go_to_login">Already have an account? Sign in</string>
+
+    <!-- Auth: errors -->
+    <string name="error_invalid_credentials">Wrong email or password</string>
+    <string name="error_email_in_use">That email is already registered</string>
+    <string name="error_session_expired">Your session expired, please sign in again</string>
+    <string name="error_network">No connection. Check your internet</string>
+    <string name="error_unexpected">Something went wrong. Please try again</string>
+    <!-- Per-field messages are authored by the backend, which owns the rules. -->
+
+    <!-- Home placeholder -->
+    <string name="home_signed_in">You are signed in</string>
+    <string name="home_sign_out">Sign out</string>
+</resources>
